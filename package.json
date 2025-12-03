@@ -1,0 +1,37 @@
+{
+  "name": "ai_api_testing_case_study_2",
+  "version": "1.0.0",
+  "description": "Playwright API Testing Framework",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:chrome": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "test:notify": "ENABLE_SLACK_NOTIFICATIONS=true playwright test --reporter=./reporters/slackReporter.js",
+    "test:with-notification": "ENABLE_SLACK_NOTIFICATIONS=true npm run test:chrome",
+    "report": "playwright show-report",
+    "codegen": "playwright codegen"
+  },
+  "keywords": [
+    "playwright",
+    "api-testing",
+    "automation",
+    "n8n",
+    "slack"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "dotenv": "^16.6.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^24.10.1"
+  }
+}
